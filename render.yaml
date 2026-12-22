@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: laposkoki
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install --omit=optional
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SAVE_SECRET
+        generateValue: true
