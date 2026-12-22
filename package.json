@@ -4,9 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node server/index.js",
-    "online": "node server/online.js",
-    "test": "node test/locomotion.test.js && node test/server.test.js && node test/save.test.js"
+    "start": "node game.js"
   },
   "engines": {
     "node": ">=20"
